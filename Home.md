@@ -1,1 +1,3 @@
-Welcome to the GRUPO02-2024-PROYINF wiki!
+# Wiki Grupo 02
+
+Los elementos trabajados son los siguientes:
