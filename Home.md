@@ -5,3 +5,4 @@ Los elementos trabajados son los siguientes:
 - [Actores relevantes y diagrama de contexto](https://github.com/Sebulais/GRUPO02-2024-PROYINF/wiki/Actores-relevantes-y-Diagrama-de-contexto)
 - [Modelo de dominio](https://github.com/Sebulais/GRUPO02-2024-PROYINF/wiki/Modelo-de-dominio)
 - [Evidencia proyecto base](https://github.com/Sebulais/GRUPO02-2024-PROYINF/wiki/Evidencia-proyecto-base)
+- [Diagramas de secuencia](https://github.com/Sebulais/GRUPO02-2024-PROYINF/wiki/Diagramas-de-Secuencia)
