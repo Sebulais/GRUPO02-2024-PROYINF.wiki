@@ -1,4 +1,4 @@
 ##  Objetivos:
-Que el programa sea capaz de leer un PDF cualquiera y pueda generar un Boletín de Vigilancia e Inteligencia en Innovación.
+Que el programa sea capaz de leer un PDF cualquiera y pueda generar un Boletín de Vigilancia e Inteligencia en Innovación, que contenga las noticias mensuales más interesantes con respecto a la temática de agricultura, a partir de ciertas fuentes de información previamente clasificadas y ordenadas.
 ## Criterios de éxito:
-Que todos los PDFs entregados sean reescritos correctamente, en el formato específico entregado.
+Que todos los PDFs entregados sean reescritos correctamente, en el formato específico entregado, para poder difundir la información más relevante al lector, en especial, aquella relacionada a la Vigilancia e Inteligencia en Innovación. En síntesis, la entrega de información útil a los lectores interesados en el tema de agricultura, mediante boletines mensuales.
