@@ -27,6 +27,7 @@ Boletín: Luego de esto, se generará el Boletín con respecto al trabajo de la 
 **Implementación 2:**
 
 Contaremos en la sección de contactos, un sistema de chat que permitirá el entrenamiento de la IA a través de sugerencias que hacen los mismos usuarios organizadores de la revista.
+
 ![Captura de pantalla 2024-11-08 232056](https://github.com/user-attachments/assets/b8039bcf-1c98-4cc2-af0f-aaa2a8aca58b)
 
 Nuestro código de la página cuenta con el esquema de este apartado del chat, siendo como funcionaria el contacto con la IA ya implementada en el futuro. (y modificar un poco el diseño)
