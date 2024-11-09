@@ -19,8 +19,11 @@ Ya con esto la API es agregada a la página para su funcionamiento, nos tocará 
 **Implementación 1:**
 
 La Api tendrá la función de destacar lo más importante en la noticia que el usuario le pasa a través de el archivo (este archivo puede contener varias noticias). Una vez analizado el archivo, este generará un boletín que será enviado al usuario.
+
 Extracción del texto: Se utilizará PyMuPDF para poder abrir los archivos pdf.
+
 Resumen: La IA destaca lo más importante de las noticias que hayan sido escogidas.
+
 Boletín: Luego de esto, se generará el Boletín con respecto al trabajo de la IA.
 
 
