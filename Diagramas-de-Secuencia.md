@@ -12,3 +12,6 @@
 
 # Historia de Usuario 005
 ![](https://github.com/Sebulais/GRUPO02-2024-PROYINF/blob/main/Files/diagrama_de_secuencia_HU005.png?raw=true)
+
+# Historia de Usuario 006
+![image](https://github.com/user-attachments/assets/a188f11c-2fbc-499f-aa9b-5930337b8f48)
