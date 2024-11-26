@@ -1,8 +1,8 @@
 **Integración de la API**
 
-Usaremos OpenAI GPT como nuestra API para la página, esta será implementada a través de una llave de API generada. 
+Usaremos GeminiAI API como nuestra API para la página, esta será implementada a través de una llave de API generada. 
 
-**Sección de Api keys - OpenAI API**
+**Sección de Api keys - Gemini API**
 ![Captura de pantalla 2024-11-08 231853](https://github.com/user-attachments/assets/9567beca-a53a-4b1a-b1fd-a2a9d92c20c6)
 
 **Llave generada:**
@@ -12,7 +12,7 @@ sk-proj-F7ZnwUZ3OsSXdRPO92x_b-lOpd1ecTWgkLvFS6BypxBkg7MDXrzWRK64ItzUrjdGxOF7f_M6
 Para poder usarla necesitamos integrar en views para la gestión de las solicitudes del usuario.
 Tendremos que acceder a la settings de nuestro proyecto y colocar la llave generada:
 
-OPENAI_API_KEY = os.getenv("Llave generada").
+GEMINI_API_KEY = os.getenv("Llave generada").
 
 Ya con esto la API es agregada a la página para su funcionamiento, nos tocará ahora modelar el como funcionara en nuestro proyecto:
 
