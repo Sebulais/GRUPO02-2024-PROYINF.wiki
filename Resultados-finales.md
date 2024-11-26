@@ -1,1 +1,1 @@
-text
+Aspectos que fueron trabajados: Visualización de noticias y boletines, retroalimentación con la IA, subcategorizar los boletines y añadir filtros de palabras prohibidas (este último en progreso)
