@@ -3,7 +3,7 @@ Este Alpha lo consideramos importante ya que si no contamos con la confirmación
 Medidas: 
 Mayor comunicación con el cliente.
 Presentar el estado actual de la página para obtener aclaraciones específicas y feedback.
-##Sistema de Software: 
+## Sistema de Software: 
 Este Alpha es importante debido a que es el que debe satisfacer los requisitos del cliente y  que permite el funcionamiento eficaz de la página.
 	Medidas: 
 Finalizar la implementación de los módulos en proceso 
