@@ -8,4 +8,4 @@ Los elementos trabajados son los siguientes:
 - [Diagramas de secuencia](https://github.com/Sebulais/GRUPO02-2024-PROYINF/wiki/Diagramas-de-Secuencia)
 - [Servicios](https://github.com/Sebulais/GRUPO02-2024-PROYINF/wiki/Servicios)
 - [Resultados finales](https://github.com/Sebulais/GRUPO02-2024-PROYINF/wiki/Resultados-finales)
-- [Autoevaluación del proyecto base (SEMAT)](https://github.com/Sebulais/GRUPO02-2024-PROYINF/wiki/Autoevaluacion)
+- [Autoevaluación del proyecto base (SEMAT)](https://github.com/Sebulais/GRUPO02-2024-PROYINF/wiki/Autoevaluacion-del-proyecto-base-(SEMAT))
