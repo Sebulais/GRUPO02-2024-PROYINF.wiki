@@ -9,3 +9,4 @@ Los elementos trabajados son los siguientes:
 - [Servicios](https://github.com/Sebulais/GRUPO02-2024-PROYINF/wiki/Servicios)
 - [Resultados finales](https://github.com/Sebulais/GRUPO02-2024-PROYINF/wiki/Resultados-finales)
 - [Autoevaluación del avance del proyecto mediante método SEMAT](https://github.com/Sebulais/GRUPO02-2024-PROYINF/wiki/Autoevaluacion-del-avance-del-proyecto-mediante-metodo-SEMAT)
+- [Los Alphas más prioritarios](https://github.com/Sebulais/GRUPO02-2024-PROYINF/wiki/Los-Alphas-más-prioritarios)
