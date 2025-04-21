@@ -15,4 +15,4 @@ Los elementos trabajados son los siguientes:
 - [Los Alphas más prioritarios](https://github.com/Sebulais/GRUPO02-2024-PROYINF/wiki/Los-Alphas-más-prioritarios)
 - [Riesgos identificados](https://github.com/Sebulais/GRUPO02-2024-PROYINF/wiki/Riegos-identificados)
 
-- [Objetivos y criterios de éxito actualizados](https://github.com/Sebulais/GRUPO02-2024-PROYINF/wiki/INF225%E2%80%90Objetivos%E2%80%90y%E2%80%90criterios%E2%80%90exito)
+- [Objetivos y criterios de éxito actualizados](https://github.com/Sebulais/GRUPO02-2024-PROYINF/wiki/Objetivos-y-criterios-de-%C3%A9xito-actualizados)
