@@ -1,1 +1,4 @@
-sample text
+##  Objetivos:
+Generar una interfaz que sea capaz de recibir PDFs relacionados con la temática de agricultura, con el propósito de generar boletines de VIGIFIA (Vigilancia e Inteligencia en Innovación), que a su vez contengan las noticias mensuales más interesantes con respecto a la temática anteriormente mencionada, con las respectivas citas a las fuentes de información de las cuales se extrajo el contenido del boletín. El proceso tiene que ser automatizado en la medida de lo posible gracias a una IA la cual debe ser entrenada correctamente.
+## Criterios de éxito:
+Que todos los PDFs entregados sean reescritos correctamente, en el formato específico entregado, para poder difundir la información más relevante al lector, en especial, aquella relacionada a la Vigilancia e Inteligencia en Innovación. En síntesis, la entrega de información útil a los lectores interesados en el tema de agricultura, mediante boletines mensuales. A su vez, se considera la integración de otros roles como el de administrar y editar tanto la interfaz como los boletines, en caso de que el sistema necesite alguna mejora o corrección. 
