@@ -17,4 +17,4 @@ Los elementos trabajados son los siguientes:
 
 - [Objetivos y criterios de éxito actualizados](https://github.com/Sebulais/GRUPO02-2024-PROYINF/wiki/Objetivos-y-criterios-de-%C3%A9xito-actualizados)
 - [Actores relevantes y diagrama de contexto actualizados](https://github.com/Sebulais/GRUPO02-2024-PROYINF/wiki/Actores-relevantes-y-Diagrama-de-contexto-actualizados)
-- [Modelo de dominio (Consideramos que este no varía)] (https://github.com/Sebulais/GRUPO02-2024-PROYINF/wiki/Modelo-de-dominio)
+- [Modelo de dominio, Consideramos que este no varía] (https://github.com/Sebulais/GRUPO02-2024-PROYINF/wiki/Modelo-de-dominio)
