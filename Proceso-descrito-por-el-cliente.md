@@ -1,1 +1,1 @@
-a
+![](https://github.com/Sebulais/GRUPO02-2024-PROYINF/blob/main/Files/proceso_cliente.png?raw=true)
