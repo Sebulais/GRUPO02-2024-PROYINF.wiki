@@ -19,3 +19,4 @@ Los elementos trabajados son los siguientes:
 - [Actores relevantes y diagrama de contexto actualizados](https://github.com/Sebulais/GRUPO02-2024-PROYINF/wiki/Actores-relevantes-y-Diagrama-de-contexto-actualizados)
 - [Modelo de dominio (Consideramos que este no varía)](https://github.com/Sebulais/GRUPO02-2024-PROYINF/wiki/Modelo-de-dominio)
 - [Proceso descrito por el cliente](https://github.com/Sebulais/GRUPO02-2024-PROYINF/wiki/Proceso-descrito-por-el-cliente)
+- [Concerns](https://github.com/Sebulais/GRUPO02-2024-PROYINF/wiki/Concerns)
