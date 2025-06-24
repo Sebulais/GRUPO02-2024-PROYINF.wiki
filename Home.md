@@ -14,6 +14,7 @@ Los elementos trabajados son los siguientes:
 - [Autoevaluación del avance del proyecto mediante método SEMAT](https://github.com/Sebulais/GRUPO02-2024-PROYINF/wiki/Autoevaluacion-del-avance-del-proyecto-mediante-metodo-SEMAT)
 - [Los Alphas más prioritarios](https://github.com/Sebulais/GRUPO02-2024-PROYINF/wiki/Los-Alphas-más-prioritarios)
 - [Riesgos identificados](https://github.com/Sebulais/GRUPO02-2024-PROYINF/wiki/Riegos-identificados)
+- [Tiempos de respuesta con Sonarqube](https://github.com/Sebulais/GRUPO02-2024-PROYINF/wiki/Tiempos-de-respuesta-con-Sonarqube)
 
 - [Objetivos y criterios de éxito actualizados](https://github.com/Sebulais/GRUPO02-2024-PROYINF/wiki/Objetivos-y-criterios-de-%C3%A9xito-actualizados)
 - [Actores relevantes y diagrama de contexto actualizados](https://github.com/Sebulais/GRUPO02-2024-PROYINF/wiki/Actores-relevantes-y-Diagrama-de-contexto-actualizados)
