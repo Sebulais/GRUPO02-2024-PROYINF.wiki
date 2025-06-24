@@ -21,3 +21,4 @@ Los elementos trabajados son los siguientes:
 - [Proceso descrito por el cliente](https://github.com/Sebulais/GRUPO02-2024-PROYINF/wiki/Proceso-descrito-por-el-cliente)
 - [Concerns](https://github.com/Sebulais/GRUPO02-2024-PROYINF/wiki/Concerns)
 - [Nueva escala de Story Points](https://github.com/Sebulais/GRUPO02-2024-PROYINF/wiki/Nueva-escala-de-Story-Points)
+- [Pruebas de carga](https://github.com/Sebulais/GRUPO02-2024-PROYINF/wiki/Pruebas-de-carga)
