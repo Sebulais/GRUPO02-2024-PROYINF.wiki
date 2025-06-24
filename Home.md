@@ -20,4 +20,4 @@ Los elementos trabajados son los siguientes:
 - [Modelo de dominio (Consideramos que este no varía)](https://github.com/Sebulais/GRUPO02-2024-PROYINF/wiki/Modelo-de-dominio)
 - [Proceso descrito por el cliente](https://github.com/Sebulais/GRUPO02-2024-PROYINF/wiki/Proceso-descrito-por-el-cliente)
 - [Concerns](https://github.com/Sebulais/GRUPO02-2024-PROYINF/wiki/Concerns)
-- [Nueva escala de Story Points](https://github.com/Sebulais/GRUPO02-2024-PROYINF/wiki/Nueva-escala-de-Planning-Poker)
+- [Nueva escala de Story Points](https://github.com/Sebulais/GRUPO02-2024-PROYINF/wiki/Nueva-escala-de-Story-Points)
